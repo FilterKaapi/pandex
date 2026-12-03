@@ -1,0 +1,11 @@
+language: elixir
+otp_release:
+  - 19
+elixir:
+  - 1.6.6
+addons:
+  apt:
+    packages:
+    - pandoc
+script:
+  - mix test
